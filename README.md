@@ -1,4 +1,4 @@
-# sonukumrdigital
+# sonukumardigital
 # 👋 Hi, I'm Sonu Kumar
 
 ### BBA Student | AI-Powered Digital Marketing Enthusiast | Business & Growth Learner | Aspiring Entrepreneur
